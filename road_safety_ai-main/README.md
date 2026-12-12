@@ -1,12 +1,13 @@
-# 5G & YZ ile Akıllı Yol Güvenliği
+# 5G ve Yapay Zekâ ile Akıllı Yol Güvenliği — Kaynak Kod
 
-TEKNOFEST 2026 projesi.
+TEKNOFEST 2026 projesinin kaynak kodu bu klasördedir.
 
-## Kurulum
+Kurulum, model dosyaları, çalıştırma ve çıktı formatı için ana dizindeki
+[README.md](../README.md) dosyasına bakın.
+
+Kısaca:
+
+```bash
 pip install -r requirements.txt
-
-## Çalıştırma
-python3 main.py
-
-## Modeller
-İlk çalıştırmada otomatik indirilir.
+python main.py          # data/test.mp4 → outputs/results.json
+```
