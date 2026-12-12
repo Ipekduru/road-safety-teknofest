@@ -106,23 +106,24 @@ git lfs pull
 
 `models/` klasörüne (veya proje köküne) aşağıdaki ağırlıklar konulmalıdır:
 
-| Dosya | Görev | Depoda var mı? |
+| Dosya | Görev | Kaynak |
 |---|---|---|
-| `face_landmarker.task` | Yüz noktaları (uyuklama/esneme) | ✅ |
-| `hand_landmarker.task` | El noktaları (direksiyon kontrolü) | ✅ |
-| `yolov8n.pt` | Hafif nesne tespiti | ❌ İnternet varsa Ultralytics otomatik indirir |
-| `rtdetr-l.pt` | Ağır nesne tespiti | ❌ İnternet varsa Ultralytics otomatik indirir |
-| `renk_modeli.pt` | Araç rengi | ❌ Özel eğitim |
-| `best.pt` | Su içme | ❌ Özel eğitim |
-| `arkaya_bakma_modeli.pt` | Sürücü davranışı | ❌ Özel eğitim |
-| `yeni_kemer_modeli.pt` | Emniyet kemeri | ❌ Özel eğitim |
-| `plaka_modeli.pt` | Plaka tespiti | ❌ Özel eğitim |
-| `arac_tip_modeli.pt` | Araç tipi | ❌ Özel eğitim |
-| `sigara_modeli.pt` | Sigara içme | ❌ Özel eğitim |
-| `telefon_modeli.pt` | Telefonla konuşma | ❌ Özel eğitim |
+| `face_landmarker.task` | Yüz noktaları (uyuklama/esneme) | Depoda mevcut |
+| `hand_landmarker.task` | El noktaları (direksiyon kontrolü) | Depoda mevcut |
+| `yolov8n.pt` | Hafif nesne tespiti | Ultralytics (otomatik indirilir) |
+| `rtdetr-l.pt` | Ağır nesne tespiti | Ultralytics (otomatik indirilir) |
+| `renk_modeli.pt` | Araç rengi | Ekip tarafından eğitildi |
+| `best.pt` | Su içme | Ekip tarafından eğitildi |
+| `arkaya_bakma_modeli.pt` | Sürücü davranışı | Ekip tarafından eğitildi |
+| `yeni_kemer_modeli.pt` | Emniyet kemeri | Ekip tarafından eğitildi |
+| `plaka_modeli.pt` | Plaka tespiti | Ekip tarafından eğitildi |
+| `arac_tip_modeli.pt` | Araç tipi | Ekip tarafından eğitildi |
+| `sigara_modeli.pt` | Sigara içme | Ekip tarafından eğitildi |
+| `telefon_modeli.pt` | Telefonla konuşma | Ekip tarafından eğitildi |
 
-Eksik özel modeller atlanır; sistem çalışmaya devam eder ancak ilgili tespitler yapılmaz.
-Özel modeller `train_all_models.py`, `train_fast.py` ve `train_plate.py` ile eğitilebilir.
+Ekip tarafından eğitilen modeller depoya eklenmemiştir. Bir model bulunamazsa
+sistem çalışmaya devam eder, yalnızca o modele ait tespit yapılmaz.
+Bu modeller `train_all_models.py`, `train_fast.py` ve `train_plate.py` ile eğitilebilir.
 
 ---
 
