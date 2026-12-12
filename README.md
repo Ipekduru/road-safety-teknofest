@@ -1,4 +1,4 @@
-# 🚗 5G ve Yapay Zekâ ile Akıllı Yol Güvenliği
+# 5G ve Yapay Zekâ ile Akıllı Yol Güvenliği
 
 **TEKNOFEST 2026** yarışması için geliştirilen, araç görüntülerini analiz ederek sürücü ihlallerini,
 yolcuları ve araç bilgilerini tespit eden bir yapay zekâ sistemidir.
